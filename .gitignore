@@ -1,0 +1,18 @@
+# Виртуальное окружение и кэш Python
+.venv/
+venv/
+__pycache__/
+*.pyc
+.pytest_cache/
+
+# Веса нейросетей (очень тяжелые, в Git нельзя)
+*.pt
+*.onnx
+
+# Обработанные данные (их можно пересоздать скриптом)
+data/processed/*
+!data/processed/.gitkeep
+
+# Временные файлы
+.DS_Store
+Thumbs.db

@@ -1,0 +1,8 @@
+ultralytics==8.4.231
+torch==2.15.0
+tensorboard==2.22.0
+opencv-python==5.1.0.95
+pillow==13.0.0
+PyYAML==6.0.4
+pytest==9.2.0
+matplotlib==3.11.2

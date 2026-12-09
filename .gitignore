@@ -16,3 +16,5 @@ data/processed/*
 # Временные файлы
 .DS_Store
 Thumbs.db
+cvat_import.zip
+cvat_export.zip

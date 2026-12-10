@@ -1,0 +1,9 @@
+model: yolo11n.pt
+epochs: 5
+imgsz: 320
+batch: 4
+lr0: 0.01
+seed: 42
+workers: 0
+device: auto
+runs_dir: runs

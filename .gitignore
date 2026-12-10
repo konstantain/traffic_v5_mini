@@ -18,3 +18,5 @@ data/processed/*
 Thumbs.db
 cvat_import.zip
 cvat_export.zip
+runs/*
+!runs/.gitkeep
